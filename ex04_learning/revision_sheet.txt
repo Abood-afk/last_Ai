@@ -1,0 +1,17 @@
+FRACTIONS
+
+WHAT IS A FRACTION?
+A fraction shows equal parts of a whole thing. It has two numbers separated by a line:
+- The bottom number (denominator) tells you how many EQUAL pieces the whole thing is cut into.
+- The top number (numerator) tells you how many of those pieces you have.
+
+AN EVERYDAY EXAMPLE
+Imagine a pizza cut into 8 equal slices:
+- Each slice is 1/8 of the pizza.
+- If you eat 3 slices, you ate 3/8 of the pizza.
+- If you eat 4 slices (4/8), you ate half of the pizza (1/2) because 4 is half of 8!
+
+REMEMBER
+- All pieces MUST be the exact same size for a fraction to be fair.
+- When the top number and bottom number are the same (like 4/4 or 8/8), you have 1 WHOLE thing.
+- To compare two fractions with different bottom numbers (like 2/3 and 3/5), change them so they share the same bottom number first (10/15 vs. 9/15), then compare the top numbers!
